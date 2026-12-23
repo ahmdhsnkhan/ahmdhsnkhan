@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://ahmadhassan.tech">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,16,19,24,30&height=160&section=header&text=Ahmad%20Hassan&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=32&desc=Platform%20Engineer%20%7C%20AI%20%2B%20DevOps&descAlignY=52" width="100%" alt="Ahmad Hassan" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,16,19,24,30&height=160&section=header&text=Ahmad%20Hassan&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=32&desc=DevOps%20Engineer%20%7C%20AI%20%2B%20DevOps&descAlignY=52" width="100%" alt="Ahmad Hassan" />
   </a>
 
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&center=true&vCenter=true&width=600&lines=DevOps+and+Platform+Engineer;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD+%C2%B7+Observability;Open+to+full-time+roles+and+consulting" alt="Typing animation" />
@@ -16,7 +16,7 @@
 
 ## 👋 About
 
-I'm a DevOps and platform engineer who also writes the application code. My work sits where infrastructure, software, and AI meet. I combine cloud, Kubernetes, CI/CD, and observability with full-stack development and AI tooling, so teams can build, ship, and run their systems on one connected foundation.
+I'm a DevOps engineer who also writes the application code. My work sits where infrastructure, software, and AI meet. I combine cloud, Kubernetes, CI/CD, and observability with full-stack development and AI tooling, so teams can build, ship, and run their systems on one connected foundation.
 
 As a founding engineer, I own infrastructure, delivery pipelines, and operations end to end.
 
